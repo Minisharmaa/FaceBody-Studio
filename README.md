@@ -149,7 +149,7 @@ computer.
 If you use FaceBody Studio in your work, please cite it **and the tools you used**. There is no paper to cite yet, so
 please cite the software itself:
 
-> Sharma, M. (2026). *FaceBody Studio* (Version 1.0) [Computer software]. https://github.com/Minisharmaa/FaceBody-Studio
+> Sharma, M. (2026). *FaceBody Studio* (Version 1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25787602
 
 The same reference is in [`CITATION.cff`](CITATION.cff). For the tools, each run's `README_results.html` has a "How to cite" section listing exactly the tools that run used, with a
 ready-made methods sentence.

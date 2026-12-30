@@ -3,6 +3,7 @@ message: "If you use FaceBody Studio, please cite it as below, and also cite the
 title: "FaceBody Studio: free, no-code analysis of faces and bodies in video for behavioural research"
 version: "1.0"
 type: software
+doi: 10.5281/zenodo.25787602
 date-released: "2026-12-30"
 repository-code: "https://github.com/Minisharmaa/FaceBody-Studio"
 url: "https://github.com/Minisharmaa/FaceBody-Studio"
