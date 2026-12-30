@@ -1,0 +1,22 @@
+# never commit recordings, results, models or large tools
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.xlsx
+*.docx
+*.zip
+*.npz
+*.task
+*_facepose/
+models/
+logs/
+cache/
+settings/
+OpenFace*/
+openpose*/
+pyfeat_env/
+.venv/
+__pycache__/
+*.pyc

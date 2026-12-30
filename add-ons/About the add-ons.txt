@@ -1,0 +1,8 @@
+Optional add-ons for FaceBody Studio
+====================================
+
+Add Py-Feat.bat    adds the Py-Feat face method (about 3 GB, needs internet).
+Add ViTPose.bat    adds the ViTPose body model (about 3 GB, needs internet).
+
+Double-click one, wait until it says it is ready, then restart FaceBody Studio.
+OpenFace and OpenPose are installed by hand: see section 2 of USER_GUIDE.pdf.
